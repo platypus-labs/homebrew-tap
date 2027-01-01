@@ -1,9 +1,9 @@
 cask "platypusdb" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.6.14"
-  sha256 arm:   "75162c9a5b74851871723e51834d97e0ef23ceb14bf7eca45d575d823fac0d43",
-         intel: "d6833481c3ba94184517fed0488423f42a4da72fc7c05efe5595c0ec98ac9d36"
+  version "0.6.15"
+  sha256 arm:   "d7b201a34e8a7ba14bc8a38ac8a8751ac318c1dfdd82ca4992a84efcae6b9ffc",
+         intel: "334d8389024adba16fd8ec55bc4d9b257cf6f360bf25b850554bead3ff6da5f8"
 
   url "https://github.com/platypus-labs/platypus-db/releases/download/v#{version}/PlatypusDB_#{version}_#{arch}.dmg"
   name "PlatypusDB"
